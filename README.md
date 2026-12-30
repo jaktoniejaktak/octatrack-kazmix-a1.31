@@ -9,6 +9,7 @@ Custom Octatrack firmware by Kazeko & Bob, built on OctaBam with modules from Mo
 | Identity | Serial | BIN | SYX | RMX |
 |---|---|---|---|---|
 | KazOT1 | `000000000001` | `A1.31_OCTABAM_LFO_DESIGNER_RANDOM_KazOT1.RMX` |
+| KazOT2 | `000000000002` | `A1.31_OCTABAM_LFO_DESIGNER_RANDOM_KazOT2.RMX` |
 
 ## Verification
 
