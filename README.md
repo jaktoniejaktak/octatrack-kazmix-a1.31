@@ -1,17 +1,10 @@
-# A1.31 OctaBam — LFO Designer Randomizer
+# A1.31 
 
 **Firmware:** A1.31 · **Build:** 32 · **Base:** A1.30 / OctaBam OS 1.40C
 
-A custom Octatrack firmware build. A1.31 adds an immediate LFO Designer
-randomizer: hold **LFO**, then tap **T1–T8** or **M1–M8**. The selected
-track's 16 Designer values are randomized; its interpolation settings and
-other tracks stay unchanged. The track key still selects the tapped track.
-The display shows `T# LFO RND` or `M# LFO RND`.
+Custom Octatrack firmware by Kazeko & Bob, built on OctaBam with modules from Modwerk. Release folders contain the firmware, source, checksums, and documentation.
 
 ## Release assets
-
-Upload these six files to the GitHub Release. Choose the KazOT identity that
-matches your setup.
 
 | Identity | Serial | BIN | SYX | RMX |
 |---|---|---|---|---|
